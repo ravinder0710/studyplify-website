@@ -27,6 +27,7 @@
         <a href="dashboard.html">Portal</a>
       </nav>
       <div class="nav-actions">
+        <button type="button" id="themeToggle" class="theme-btn" aria-label="Toggle dark mode">Dark</button>
         <a href="#pricing" class="btn btn-outline-dark">Pricing</a>
         <a href="contact.html" class="btn btn-primary">Book Free Demo</a>
       </div>
@@ -55,6 +56,15 @@
             <span>&#10003; 100% Live 1-on-1 Mentor</span>
             <span>&#10003; EST / PST / GMT / IST Slots</span>
             <span>&#10003; Recordings + GitHub Portfolio</span>
+          </div>
+          <div style="margin-top:16px;">
+            <div class="tz-bar" role="group" aria-label="Check live class time in your timezone">
+              <button type="button" class="tz-btn active" data-tz="est">Toronto / NY (EST)</button>
+              <button type="button" class="tz-btn" data-tz="pst">Vancouver (PST)</button>
+              <button type="button" class="tz-btn" data-tz="gmt">London (GMT)</button>
+              <button type="button" class="tz-btn" data-tz="ist">India (IST)</button>
+            </div>
+            <div id="tzSchedule" style="margin-top:6px;font-size:0.84rem;font-weight:700;color:#0B3C7D;">Mon–Thu &bull; 9:30 AM – 11:30 AM EST (Toronto / New York)</div>
           </div>
         </div>
 

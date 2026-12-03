@@ -1,4 +1,34 @@
 document.addEventListener("DOMContentLoaded", () => {
+  // Theme Toggle (Light / Cyber-Dark Mode)
+  const themeBtn = document.getElementById("themeToggle");
+  if (themeBtn) {
+    if (localStorage.getItem("sp_theme") === "dark") {
+      document.body.classList.add("dark-mode");
+      themeBtn.textContent = "Light";
+    }
+    themeBtn.addEventListener("click", () => {
+      const isDark = document.body.classList.toggle("dark-mode");
+      themeBtn.textContent = isDark ? "Light" : "Dark";
+      localStorage.setItem("sp_theme", isDark ? "dark" : "light");
+    });
+  }
+
+  // Global Timezone Live Schedule Switcher
+  const tzOut = document.getElementById("tzSchedule");
+  const tzMap = {
+    est: "Mon–Thu • 9:30 AM – 11:30 AM EST (Toronto / New York)",
+    pst: "Mon–Thu • 6:30 AM – 8:30 AM PST (Vancouver / Seattle)",
+    gmt: "Mon–Thu • 2:30 PM – 4:30 PM GMT (London, UK)",
+    ist: "Mon–Thu • 8:00 PM – 10:00 PM IST (India)"
+  };
+  document.querySelectorAll("[data-tz]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-tz]").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      if (tzOut) tzOut.textContent = tzMap[btn.getAttribute("data-tz")] || tzMap.est;
+    });
+  });
+
   // Mobile drawer toggle + auto-close on desktop resize
   const toggleBtn = document.getElementById("menuToggle");
   const drawer = document.getElementById("mobileDrawer");
