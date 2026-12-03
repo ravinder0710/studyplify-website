@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Studyplify — Flagship 1-on-1 Live Mentorship for Data Analytics, Analytics Engineering, Power BI MCP, AWS, Azure, PMP & Security+." />
+  <title>Studyplify | Next-Level 1-on-1 Data, Cloud &amp; AI Mentorship Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-ribbon">
+    1-on-1 Live Mentorship Slots Open for USA, Canada, UK &amp; India Timezones &bull; Includes Power BI Modeling MCP Capstone
+    <a href="contact.html">Book Free 15-Min Demo &rarr;</a>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" aria-label="Studyplify Home">
+        <img src="assets/studyplify-logo-dark.svg" alt="Studyplify" class="brand-logo" />
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="courses.html">All Courses</a>
+        <a href="blog.html">Guides</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="dashboard.html">Portal</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#pricing" class="btn btn-outline-dark">Pricing</a>
+        <a href="contact.html" class="btn btn-primary">Book Free Demo</a>
+      </div>
+      <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer">
+      <a href="index.html">Home</a><a href="courses.html">All Courses</a><a href="blog.html">Guides</a>
+      <a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="dashboard.html">Portal</a>
+      <a href="contact.html" class="btn btn-primary">Book Free Demo</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Live Interactive 1-on-1 Mentorship</span>
+          <h1>Master High-Income <span class="gradient-text">Data, Cloud &amp; AI</span> Skills — Live 1-on-1.</h1>
+          <p>Skip generic pre-recorded playlists. Learn directly with senior practitioners through 70% hands-on live labs, real enterprise pipelines, and first-attempt certification prep built around your full-time job.</p>
+          <div class="hero-ctas">
+            <a href="courses.html" class="btn btn-primary">Explore All Top Courses</a>
+            <a href="#finder" class="btn btn-outline">Find Your Exact Track &darr;</a>
+          </div>
+          <div class="hero-trust">
+            <span>&#10003; 100% Live 1-on-1 Mentor</span>
+            <span>&#10003; EST / PST / GMT / IST Slots</span>
+            <span>&#10003; Recordings + GitHub Portfolio</span>
+          </div>
+        </div>
+
+        <!-- Interactive Live Lab Workspace Card -->
+        <div class="workspace-card">
+          <div class="ws-top">
+            <div class="ws-dots">
+              <span style="background:#EF4444;"></span>
+              <span style="background:#F59E0B;"></span>
+              <span style="background:#22C55E;"></span>
+            </div>
+            <span style="font-size:0.76rem;color:#94A3B8;font-weight:600;">Studyplify Live Lab Workspace</span>
+          </div>
+          <div class="ws-tabs" role="tablist">
+            <button type="button" class="ws-tab active" data-ws-tab="mcp">Power BI MCP</button>
+            <button type="button" class="ws-tab" data-ws-tab="sql">SQL + Python</button>
+            <button type="button" class="ws-tab" data-ws-tab="cloud">AWS / PMP</button>
+          </div>
+
+          <div class="ws-panel active" data-ws-panel="mcp">
+            <div class="ws-code">
+              <span style="color:#64748B;">// VS Code Copilot &rarr; Power BI Modeling MCP Server</span><br/>
+              &gt; Audit semantic model (.pbip / TMDL) for best practices<br/>
+              &gt; Create _Measures: YoY_Growth_%, YTD_Revenue, Margin_%<br/>
+              <span id="auditOutput" style="color:#34D399;">&#10003; Ready to run live semantic model audit</span>
+            </div>
+            <div class="ws-run-row">
+              <span style="font-size:0.76rem;color:#94A3B8;">Click to simulate MCP live check:</span>
+              <button type="button" id="runLiveAudit" class="ws-run-btn">&#9654; Run Live MCP Audit</button>
+            </div>
+            <div class="ws-metrics">
+              <div class="ws-metric"><strong>60h / 100h</strong><span>1-on-1 Analytics Tracks</span></div>
+              <div class="ws-metric"><strong>4 Projects</strong><span>GitHub + Power BI Ready</span></div>
+            </div>
+          </div>
+
+          <div class="ws-panel" data-ws-panel="sql">
+            <div class="ws-code">
+              <span style="color:#64748B;">-- Production SQL Cohort &amp; MoM Growth</span><br/>
+              WITH monthly_rev AS (<br/>
+              &nbsp;&nbsp;SELECT DATE_TRUNC('month', order_dt) m, SUM(rev) r<br/>
+              &nbsp;&nbsp;FROM fact_orders GROUP BY 1<br/>
+              )<br/>
+              SELECT m, r, LAG(r) OVER(ORDER BY m) AS prev_m FROM monthly_rev;
+            </div>
+            <div class="ws-metrics">
+              <div class="ws-metric"><strong>PostgreSQL</strong><span>CTEs &amp; Window Functions</span></div>
+              <div class="ws-metric"><strong>Python ETL</strong><span>Pandas + DuckDB + Stats</span></div>
+            </div>
+          </div>
+
+          <div class="ws-panel" data-ws-panel="cloud">
+            <div class="ws-code">
+              <span style="color:#64748B;"># Global Certification Readiness Plan</span><br/>
+              Track: AWS SAA-C03 / Azure AZ-104 / PMP / Security+<br/>
+              Labs : Live Console + Timed 180-Q Mock Simulators<br/>
+              <span style="color:#34D399;">&#10003; First-Attempt Exam Strategy &amp; Domain Audits</span>
+            </div>
+            <div class="ws-metrics">
+              <div class="ws-metric"><strong>6+ Certs</strong><span>Cloud, Security &amp; PM</span></div>
+              <div class="ws-metric"><strong>1-on-1</strong><span>Custom Study Timeline</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Animated Marquee Strip -->
+    <div class="marquee-wrap" aria-label="Supported technologies and certifications">
+      <div class="marquee-track">
+        <span class="tech-badge">Microsoft Power BI (.pbip)</span>
+        <span class="tech-badge">Power BI Modeling MCP Server</span>
+        <span class="tech-badge">PostgreSQL &amp; DuckDB</span>
+        <span class="tech-badge">Python &amp; Pandas</span>
+        <span class="tech-badge">dbt Core &amp; Snowflake</span>
+        <span class="tech-badge">AWS Solutions Architect</span>
+        <span class="tech-badge">Microsoft Azure AZ-104</span>
+        <span class="tech-badge">PMI PMP Certification</span>
+        <span class="tech-badge">CompTIA Security+ &amp; GRC</span>
+        <span class="tech-badge">Cisco CCNA</span>
+        <span class="tech-badge">Streamlit &amp; Plotly</span>
+        <span class="tech-badge">Microsoft Power BI (.pbip)</span>
+        <span class="tech-badge">Power BI Modeling MCP Server</span>
+        <span class="tech-badge">PostgreSQL &amp; DuckDB</span>
+        <span class="tech-badge">Python &amp; Pandas</span>
+        <span class="tech-badge">dbt Core &amp; Snowflake</span>
+        <span class="tech-badge">AWS Solutions Architect</span>
+        <span class="tech-badge">Microsoft Azure AZ-104</span>
+        <span class="tech-badge">PMI PMP Certification</span>
+        <span class="tech-badge">CompTIA Security+ &amp; GRC</span>
+        <span class="tech-badge">Cisco CCNA</span>
+      </div>
+    </div>
+
+    <!-- Live Metrics Bar -->
+    <section class="metrics-bar">
+      <div class="container metrics-grid">
+        <div class="metric-box"><strong>100%</strong><span>Live 1-on-1 Mentorship</span></div>
+        <div class="metric-box"><strong>70%</strong><span>Hands-On Practical Execution</span></div>
+        <div class="metric-box"><strong>4+</strong><span>Enterprise Portfolio Projects</span></div>
+        <div class="metric-box"><strong>4 Zones</strong><span>EST &bull; CST &bull; PST &bull; IST</span></div>
+      </div>
+    </section>
+
+    <!-- Interactive Track Recommender -->
+    <section id="finder" class="section section-alt reveal">
+      <div class="container">
+        <div class="finder-box">
+          <div class="finder-grid">
+            <div>
+              <span class="pill pill-hot">Interactive Track Finder</span>
+              <h2 style="margin:0 0 10px;color:#071E3D;">Find Your Ideal Track in 10 Seconds</h2>
+              <p style="margin:0 0 18px;color:#334155;">Select your current background and target goal to get a tailored Studyplify recommendation.</p>
+              <div class="form-group">
+                <label for="finderBg">Your Current Background</label>
+                <select id="finderBg">
+                  <option value="excel">Working in Excel / Operations / Finance</option>
+                  <option value="nontech">Non-Tech / Career Switcher</option>
+                  <option value="tech">IT / Developer / Cloud Engineer</option>
+                </select>
+              </div>
+              <div class="form-group" style="margin-bottom:0;">
+                <label for="finderGoal">Your Primary Goal</label>
+                <select id="finderGoal">
+                  <option value="analytics">Upgrade to Data Analyst (60-Hr Fast-Track)</option>
+                  <option value="mastery">Zero-to-Hero Data Analytics (100-Hr Mastery)</option>
+                  <option value="engineering">Analytics Engineering (SQL + dbt + Snowflake)</option>
+                  <option value="cloud">Clear AWS / Azure Cloud Certification</option>
+                  <option value="security">Clear PMP / Security+ / GRC Certification</option>
+                </select>
+              </div>
+            </div>
+            <div class="finder-result">
+              <span class="pill" style="background:rgba(56,189,248,0.18);color:#38BDF8;">Recommended For You</span>
+              <h3 id="recTitle">AI-Augmented Data Analytics (60 Hours | 1-on-1)</h3>
+              <p id="recDesc">Built for busy working professionals: Excel Power Query, Production SQL, Power BI (.pbip + DAX), Python EDA &amp; Power BI Modeling MCP Server.</p>
+              <div id="recMeta" style="font-size:0.82rem;color:#94A3B8;margin-bottom:18px;">7.5 Weeks &bull; Mon–Thu (2h/day) &bull; 4 Portfolio Deliverables</div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                <button id="recSyllabusBtn" class="btn btn-primary" data-modal="da-60">View Exact Syllabus</button>
+                <a href="contact.html" class="btn btn-outline">Book Free Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Top Courses Catalog -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Top Industry Programs &amp; Certifications</h2>
+          <p>Every program is delivered live 1-on-1 with real projects, datasets, and personalized mentor feedback.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter top courses">
+          <button class="filter-btn active" data-filter="all">All Top Courses (8)</button>
+          <button class="filter-btn" data-filter="analytics">Data, AI &amp; BI</button>
+          <button class="filter-btn" data-filter="cloud">Cloud &amp; Networking</button>
+          <button class="filter-btn" data-filter="security">Cybersecurity &amp; PM</button>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card-featured" data-category="analytics">
+            <div>
+              <span class="pill pill-hot">Most Popular &bull; Working Pros</span>
+              <h3>AI-Augmented Data Analytics (60 Hrs)</h3>
+              <p>Fast-track 7.5-week 1-on-1 program built for US/Canada working professionals to automate reporting and master modern BI.</p>
+              <div class="tag-row"><span class="tag">Excel Power Query</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Python</span><span class="tag">MCP Server</span></div>
+              <div class="card-meta"><span>&#128337; 60 Hours</span><span>&#128197; Mon–Thu (2h/day)</span></div>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button class="btn btn-navy" data-modal="da-60">View Syllabus</button>
+              <a href="contact.html" class="btn btn-outline-dark">Book Demo</a>
+            </div>
+          </article>
+
+          <article class="card card-featured" data-category="analytics">
+            <div>
+              <span class="pill pill-hot">Flagship Mastery &bull; 4 Projects</span>
+              <h3>Full-Stack Data Analytics Mastery (100 Hrs)</h3>
+              <p>Zero-to-hero 12.5-week mentorship covering Python + OOPs, APIs/Scraping, Applied Stats &amp; A/B Testing, SQL ETL, Streamlit NLP &amp; MCP.</p>
+              <div class="tag-row"><span class="tag">Python + OOPs</span><span class="tag">Stats &amp; A/B</span><span class="tag">SQL ETL</span><span class="tag">Streamlit</span></div>
+              <div class="card-meta"><span>&#128337; 100 Hours</span><span>&#128188; 4 Industrial Projects</span></div>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button class="btn btn-navy" data-modal="da-100">View Syllabus</button>
+              <a href="contact.html" class="btn btn-outline-dark">Book Demo</a>
+            </div>
+          </article>
+
+          <article class="card card-blue" data-category="analytics">
+            <div>
+              <span class="pill">Modern Data Stack</span>
+              <h3>Analytics Engineering (SQL + dbt + Snowflake)</h3>
+              <p>Learn production warehouse modeling, dbt staging/mart layers, data quality tests, and CI/CD analytics pipelines.</p>
+              <div class="tag-row"><span class="tag">Snowflake</span><span class="tag">dbt Core</span><span class="tag">SQL Testing</span><span class="tag">Git</span></div>
+              <div class="card-meta"><span>&#128337; 45 Hours</span><span>&#128640; Warehouse Project</span></div>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button class="btn btn-navy" data-modal="ae-45">View Syllabus</button>
+              <a href="contact.html" class="btn btn-outline-dark">Book Demo</a>
+            </div>
+          </article>
+
+          <article class="card card-blue" data-category="analytics">
+            <div>
+              <span class="pill">Next-Gen AI Track</span>
+              <h3>Generative AI &amp; Power BI MCP Automation</h3>
+              <p>Master Model Context Protocol (MCP), Copilot workflows, automated semantic model audits, and privacy-safe AI prompting.</p>
+              <div class="tag-row"><span class="tag">Power BI MCP</span><span class="tag">TMDL</span><span class="tag">Copilot</span><span class="tag">AI Governance</span></div>
+              <div class="card-meta"><span>&#128337; 30 Hours</span><span>&#9889; Live AI Labs</span></div>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button class="btn btn-navy" data-modal="ai-mcp">View Syllabus</button>
+              <a href="contact.html" class="btn btn-outline-dark">Book Demo</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="cloud">
+            <div>
+              <span class="pill">Cloud Architecture</span>
+              <h3>AWS Solutions Architect (SAA-C03)</h3>
+              <p>Hands-on VPC, IAM, EC2, S3, RDS &amp; Serverless labs paired with 4 timed exam simulators and architecture reviews.</p>
+              <div class="tag-row"><span class="tag">AWS Console</span><span class="tag">VPC &amp; IAM</span><span class="tag">Serverless</span><span class="tag">4 Mocks</span></div>
+              <div class="card-meta"><span>&#128337; 40 Hours</span><span>&#127919; Exam-Ready</span></div>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button class="btn btn-navy" data-modal="aws-saa">View Syllabus</button>
+              <a href="contact.html" class="btn btn-outline-dark">Book Demo</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="cloud">
+            <div>
+              <span class="pill">Microsoft Cloud</span>
+              <h3>Microsoft Azure Administrator (AZ-104)</h3>
+              <p>Entra ID, RBAC governance, Virtual Networks, Storage, Containers &amp; Azure Monitor with live portal walkthroughs.</p>
+              <div class="tag-row"><span class="tag">Entra ID</span><span class="tag">Azure VNets</span><span class="tag">RBAC</span><span class="tag">Labs</span></div>
+              <div class="card-meta"><span>&#128337; 36 Hours</span><span>&#127919; Portal Labs</span></div>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button class="btn btn-navy" data-modal="azure-104">View Syllabus</button>
+              <a href="contact.html" class="btn btn-outline-dark">Book Demo</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="security">
+            <div>
+              <span class="pill">Leadership &amp; Agile</span>
+              <h3>PMP Certification Mentorship</h3>
+              <p>People, Process &amp; Business domains (Agile + Hybrid + Predictive), EVM math, and 180-question timed mock drills.</p>
+              <div class="tag-row"><span class="tag">35 PDUs</span><span class="tag">Agile/Hybrid</span><span class="tag">EVM</span><span class="tag">180-Q Sim</span></div>
+              <div class="card-meta"><span>&#128337; 35+ Hours</span><span>&#127919; PMI Aligned</span></div>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button class="btn btn-navy" data-modal="pmp">View Syllabus</button>
+              <a href="contact.html" class="btn btn-outline-dark">Book Demo</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="security">
+            <div>
+              <span class="pill">Cybersecurity &amp; Network</span>
+              <h3>CompTIA Security+, GRC &amp; CCNA</h3>
+              <p>Threat defense, cryptography, risk governance frameworks, and Cisco subnetting/routing labs with 1-on-1 guidance.</p>
+              <div class="tag-row"><span class="tag">Security+</span><span class="tag">GRC</span><span class="tag">CCNA</span><span class="tag">Scenario Labs</span></div>
+              <div class="card-meta"><span>&#128337; 40 Hours</span><span>&#128737; Lab-Driven</span></div>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button class="btn btn-navy" data-modal="sec-ccna">View Syllabus</button>
+              <a href="contact.html" class="btn btn-outline-dark">Book Demo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Showcase (What Learners Build) -->
+    <section class="section section-alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>What You Build &amp; Ship to GitHub</h2>
+          <p>Real North American business projects with clean architectures—zero toy Titanic datasets.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div class="mini-viz">
+              <svg viewBox="0 0 240 60" width="100%" height="56" aria-hidden="true">
+                <rect x="8" y="32" width="22" height="22" rx="4" fill="#93C5FD"/>
+                <rect x="42" y="22" width="22" height="32" rx="4" fill="#3B82F6"/>
+                <rect x="76" y="14" width="22" height="40" rx="4" fill="#1D4ED8"/>
+                <rect x="110" y="20" width="22" height="34" rx="4" fill="#06B6D4"/>
+                <rect x="144" y="8" width="22" height="46" rx="4" fill="#0B3C7D"/>
+                <rect x="178" y="16" width="22" height="38" rx="4" fill="#FF5A36"/>
+              </svg>
+            </div>
+            <h3>Automated Financial Ops Dashboard</h3>
+            <p>Multi-file Power Query pipeline combining regional CSVs into a one-click Excel executive tracker.</p>
+            <div class="tag-row"><span class="tag">Power Query</span><span class="tag">XLOOKUP</span><span class="tag">KPIs</span></div>
+          </div>
+
+          <div class="card">
+            <div class="mini-viz">
+              <svg viewBox="0 0 240 60" width="100%" height="56" aria-hidden="true">
+                <polyline points="8,48 48,38 88,42 128,22 168,26 208,10 232,14" fill="none" stroke="#1D4ED8" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="128" cy="22" r="4" fill="#FF5A36"/><circle cx="208" cy="10" r="4" fill="#06B6D4"/>
+              </svg>
+            </div>
+            <h3>E-Commerce SQL + Power BI Warehouse</h3>
+            <p>PostgreSQL Cohort Retention &amp; RFM engine feeding a Star Schema .pbip executive dashboard.</p>
+            <div class="tag-row"><span class="tag">PostgreSQL</span><span class="tag">Python ETL</span><span class="tag">DAX</span></div>
+          </div>
+
+          <div class="card card-featured">
+            <div class="mini-viz">
+              <div style="font-family:monospace;font-size:0.75rem;color:#0B3C7D;font-weight:700;">
+                MCP &rarr; .pbip (TMDL)<br/>&#10003; 12 Measures Validated<br/>&#10003; Auto-Documented
+              </div>
+            </div>
+            <h3>Power BI Modeling MCP Capstone</h3>
+            <p>AI-assisted semantic model audit, bulk DAX engineering, and version-controlled GitHub BI repo.</p>
+            <div class="tag-row"><span class="tag">MCP Server</span><span class="tag">Copilot</span><span class="tag">GitHub</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Capstone Architecture Spotlight -->
+    <section class="section section-dark reveal">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" style="background:rgba(56,189,248,0.16);color:#38BDF8;border-color:rgba(56,189,248,0.35);">Industry-First Capstone</span>
+          <h2>Inside Our Power BI Modeling MCP Server Project</h2>
+          <p>While other academies teach outdated static charts, Studyplify learners engineer end-to-end AI-augmented BI pipelines.</p>
+        </div>
+        <div class="pipeline-grid">
+          <div class="pipe-step"><strong>Step 01 &bull; Extract</strong><h4>Production SQL</h4><p>Query multi-table retail &amp; retention data using CTEs and Window Functions in PostgreSQL.</p></div>
+          <div class="pipe-step"><strong>Step 02 &bull; Transform</strong><h4>Python ETL</h4><p>Clean messy records, handle outliers, and run automated EDA using Pandas &amp; SQLAlchemy.</p></div>
+          <div class="pipe-step"><strong>Step 03 &bull; Model</strong><h4>Star Schema (.pbip)</h4><p>Build a Git-ready TMDL semantic model with Fact/Dim tables and a dedicated Date table.</p></div>
+          <div class="pipe-step"><strong>Step 04 &bull; AI + MCP</strong><h4>MCP Server Audit</h4><p>Connect VS Code / Copilot via Power BI Modeling MCP to validate DAX &amp; auto-document the model.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive ROI Calculator + Pricing -->
+    <section id="pricing" class="section reveal">
+      <div class="container">
+        <div class="roi-box">
+          <div>
+            <span class="pill pill-hot">Workplace Automation ROI</span>
+            <h3 style="margin:0 0 8px;color:#071E3D;">How Much Time Will Automation Save You?</h3>
+            <p style="margin:0 0 14px;color:#334155;font-size:0.92rem;">Slide to set how many hours/week you currently spend on manual Excel copy-paste or reporting:</p>
+            <label for="roiSlider" style="font-weight:700;color:#0B3C7D;font-size:0.9rem;">Manual Hours / Week: <span id="roiHrsVal" style="color:#FF5A36;">6 hrs/week</span></label>
+            <input id="roiSlider" class="range-slider" type="range" min="2" max="20" value="6" />
+          </div>
+          <div class="roi-output">
+            <span style="font-size:0.82rem;color:#BAE6FD;text-transform:uppercase;font-weight:700;">Estimated Time Saved</span>
+            <strong id="roiAnnual">300+ hrs/yr</strong>
+            <span style="font-size:0.85rem;color:#E2E8F0;">Using Power Query, SQL Views &amp; Python ETL</span>
+          </div>
+        </div>
+
+        <div class="section-head" style="margin-bottom:24px;">
+          <h2>Transparent 1-on-1 Mentorship Plans</h2>
+          <p style="margin-bottom:18px;">Flexible milestone billing with zero hidden fees. Switch currency below:</p>
+          <div class="currency-switch" role="group" aria-label="Select currency">
+            <button type="button" class="curr-btn active" data-curr="usd">USD ($)</button>
+            <button type="button" class="curr-btn" data-curr="cad">CAD (C$)</button>
+            <button type="button" class="curr-btn" data-curr="inr">INR (₹)</button>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="card card-featured">
+            <div>
+              <span class="pill pill-hot">Fast-Track &bull; 60 Hours</span>
+              <h3>AI-Augmented Data Analytics</h3>
+              <div id="priceT1" class="price-big">$1,799</div>
+              <span id="subT1" class="price-sub">USD &bull; or 2 &times; $900 milestone split</span>
+              <ul class="price-list">
+                <li>&#10003; 30 Live 1-on-1 Sessions (2h each)</li>
+                <li>&#10003; Excel, SQL, Power BI (.pbip) &amp; Python</li>
+                <li>&#10003; Power BI Modeling MCP Capstone</li>
+                <li>&#10003; Recordings, Playbooks &amp; Mock Q&amp;A</li>
+              </ul>
+            </div>
+            <a href="contact.html" class="btn btn-primary" style="width:100%;">Book Free Demo First</a>
+          </div>
+
+          <div class="card card-blue">
+            <div>
+              <span class="pill">Zero-to-Mastery &bull; 100 Hours</span>
+              <h3>Full-Stack Data Analytics Mastery</h3>
+              <div id="priceT2" class="price-big">$2,699</div>
+              <span id="subT2" class="price-sub">USD &bull; or 2 &times; $1,350 milestone split</span>
+              <ul class="price-list">
+                <li>&#10003; 50 Live 1-on-1 Sessions (2h each)</li>
+                <li>&#10003; Python OOPs, APIs, Stats &amp; A/B Testing</li>
+                <li>&#10003; 4 Industrial Projects (incl. Streamlit + MCP)</li>
+                <li>&#10003; ATS Resume + 5 Mock Interviews</li>
+              </ul>
+            </div>
+            <a href="contact.html" class="btn btn-navy" style="width:100%;">Book Free Demo First</a>
+          </div>
+
+          <div class="card">
+            <div>
+              <span class="pill">Certification Accelerator</span>
+              <h3>AWS / Azure / PMP / Security+</h3>
+              <div id="priceT3" class="price-big">$1,199</div>
+              <span id="subT3" class="price-sub">USD &bull; Cloud / PMP / Security+</span>
+              <ul class="price-list">
+                <li>&#10003; 35–40 Hours Live 1-on-1 Labs</li>
+                <li>&#10003; Personalized Study &amp; Exam Roadmap</li>
+                <li>&#10003; Timed Practice Simulators &amp; Audits</li>
+                <li>&#10003; Flexible Work-Friendly Timezones</li>
+              </ul>
+            </div>
+            <a href="contact.html" class="btn btn-outline-dark" style="width:100%;">Book Free Demo First</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="section section-alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Why Studyplify Beats Recorded Bootcamps</h2>
+          <p>Built for busy professionals who need real mastery, not 200 hours of passive video playlists.</p>
+        </div>
+        <div class="compare-grid">
+          <div class="card compare-bad">
+            <h3>Typical Recorded Courses</h3>
+            <ul class="compare-list">
+              <li>&#10007; One-size-fits-all pre-recorded videos</li>
+              <li>&#10007; Zero real-time debugging when you get stuck</li>
+              <li>&#10007; Outdated Titanic / Superstore sample datasets</li>
+              <li>&#10007; No AI governance or Power BI MCP workflows</li>
+              <li>&#10007; Rigid schedules that clash with full-time jobs</li>
+            </ul>
+          </div>
+          <div class="card compare-good">
+            <h3>Studyplify Live 1-on-1 Mentorship</h3>
+            <ul class="compare-list">
+              <li>&#10003; 100% live 1-on-1 personalized pace &amp; mentorship</li>
+              <li>&#10003; 70% hands-on live coding, SQL &amp; DAX debugging</li>
+              <li>&#10003; 4 modern projects + Power BI MCP Server Capstone</li>
+              <li>&#10003; Flexible EST / CST / PST / IST evening &amp; morning slots</li>
+              <li>&#10003; ATS Resume, GitHub portfolio &amp; 1-on-1 Mock Interviews</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2 style="margin:0 0 6px;font-size:1.7rem;">Ready to Experience a Live 1-on-1 Session?</h2>
+            <p style="margin:0;color:#DBEAFE;">Book a free 15-minute strategy call + live mini demo with a senior mentor today.</p>
+          </div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a href="contact.html" class="btn btn-primary">Book Free Demo Now</a>
+            <a href="https://wa.me/918839002163" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="floating-cta">
+    <a href="https://wa.me/918839002163" target="_blank" rel="noopener noreferrer" class="floating-pill">WhatsApp Mentor</a>
+  </div>
+
+  <div id="infoModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+        <h3 id="modalTitle" style="margin:0;color:#0B3C7D;">Program Syllabus</h3>
+        <button id="closeModal" class="btn btn-outline-dark" style="padding:6px 12px;">Close</button>
+      </div>
+      <div id="modalBody"></div>
+      <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="contact.html" class="btn btn-primary">Book Free 1-on-1 Demo</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/studyplify-logo.svg" alt="Studyplify" style="height:34px;margin-bottom:12px;" />
+          <p style="font-size:0.87rem;max-width:290px;margin:0;">Studyplify delivers live, interactive 1-on-1 mentorship in Data Analytics, Analytics Engineering, AI Workflows, and Global IT Certifications.</p>
+        </div>
+        <div>
+          <h4>Top Programs</h4>
+          <ul>
+            <li><a href="courses.html">Data Analytics (60 Hrs)</a></li>
+            <li><a href="courses.html">Data Analytics Mastery (100 Hrs)</a></li>
+            <li><a href="courses.html">Analytics Engineering (dbt)</a></li>
+            <li><a href="courses.html">AWS, Azure, PMP &amp; Security+</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources &amp; Policies</h4>
+          <ul>
+            <li><a href="blog.html">Guides &amp; Blog</a></li>
+            <li><a href="faq.html">FAQs</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="refund-policy.html">Refund Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="contact.html">Book Free Demo</a></li>
+            <li><a href="dashboard.html">Student Portal</a></li>
+            <li><a href="https://wa.me/918839002163" target="_blank" rel="noopener noreferrer">WhatsApp Support</a></li>
+            <li><a href="mailto:support@studyplify.in">support@studyplify.in</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Studyplify. All Rights Reserved.</span>
+        <span>Live Interactive 1-on-1 Global Mentorship</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

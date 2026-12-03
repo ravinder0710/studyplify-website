@@ -1,0 +1,165 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us &amp; Book Free Demo | Studyplify</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" aria-label="Studyplify Home">
+        <img src="assets/studyplify-logo-dark.svg" alt="Studyplify" class="brand-logo" />
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="courses.html">All Courses</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="active">Contact Us</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary">Book Free Demo</a>
+      </div>
+      <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer">
+      <a href="index.html">Home</a>
+      <a href="courses.html">All Courses</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="contact.html" class="btn btn-primary">Book Free Demo</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-sm">
+      <div class="container">
+        <span class="eyebrow">Free 15-Minute Consultation</span>
+        <h1>Book Your Free 1-on-1 Demo Session</h1>
+        <p style="margin-bottom:0;">Share your target program and timezoneâ€”we'll confirm your live 15-minute strategy call &amp; mini demo.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="form-card">
+          <h2 style="margin:0 0 18px;color:#0B3C7D;">Get Free Consultation</h2>
+          <form data-demo-form>
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input id="fullName" name="fullName" type="text" placeholder="e.g., Jordan Patel" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="whatsapp">WhatsApp Number</label>
+              <input id="whatsapp" name="whatsapp" type="tel" placeholder="+1 (416) 555-0199" required />
+            </div>
+            <div class="form-group">
+              <label for="program">Program / Certification Interested In</label>
+              <select id="program" name="program" required>
+                <option value="">Select a program...</option>
+                <option value="da-60">AI-Augmented Data Analytics (60 Hrs | 1-on-1)</option>
+                <option value="da-100">Full-Stack Data Analytics Mastery (100 Hrs | 1-on-1)</option>
+                <option value="aws">AWS Solutions Architect (SAA-C03)</option>
+                <option value="azure">Microsoft Azure Administrator (AZ-104)</option>
+                <option value="pmp">PMP Certification Mentorship</option>
+                <option value="sec">CompTIA Security+ / GRC / CCNA</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="timezone">Preferred Timezone</label>
+              <select id="timezone" name="timezone" required>
+                <option value="EST">Eastern Time (EST â€” Toronto / New York)</option>
+                <option value="CST">Central Time (CST)</option>
+                <option value="PST">Pacific Time (PST â€” Vancouver / Seattle)</option>
+                <option value="IST">India Standard Time (IST)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="goals">Your Background &amp; Goals</label>
+              <textarea id="goals" name="goals" rows="3" placeholder="Tell us your current role and target timeline..."></textarea>
+            </div>
+            <div class="form-group" style="display:flex;align-items:flex-start;gap:8px;">
+              <input id="consent" type="checkbox" required style="width:auto;margin-top:4px;" />
+              <label for="consent" style="margin:0;font-weight:400;font-size:0.84rem;color:#475569;">I agree to Studyplify contacting me via email or WhatsApp regarding my consultation.</label>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Request Free Demo Slot</button>
+            <div class="alert-box">Thank you! Your demo request has been received. Our team will contact you within 24 hours.</div>
+          </form>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <div class="card">
+            <h3>Direct Support Channels</h3>
+            <p><strong>Brand:</strong> Studyplify (Online 1-on-1 Mentorship)</p>
+            <p><strong>Email:</strong> <a href="mailto:support@studyplify.in" style="color:#0D458F;font-weight:600;">support@studyplify.in</a></p>
+            <p><strong>WhatsApp:</strong> <a href="https://wa.me/918839002163" target="_blank" rel="noopener noreferrer" style="color:#0D458F;font-weight:600;">+91 88390 02163</a></p>
+            <p style="margin-bottom:0;"><strong>Regions Served:</strong> USA, Canada, UK &amp; India</p>
+          </div>
+          <div class="card">
+            <h3>What Happens in Your 15-Min Demo?</h3>
+            <ul style="padding-left:18px;color:#334155;margin:0;">
+              <li style="margin-bottom:8px;">Quick assessment of your current tools &amp; target role.</li>
+              <li style="margin-bottom:8px;">10-minute live hands-on preview (SQL, Power BI, or MCP workflow).</li>
+              <li>Clear schedule &amp; milestone plan tailored to your work hours.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/studyplify-logo.svg" alt="Studyplify" style="height:34px;margin-bottom:12px;" />
+          <p style="font-size:0.87rem;max-width:290px;margin:0;">Studyplify delivers live, interactive 1-on-1 mentorship in Data Analytics, AI Workflows, and Global IT Certifications.</p>
+        </div>
+        <div>
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="courses.html">All Courses</a></li>
+            <li><a href="blog.html">Blog &amp; Guides</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="dashboard.html">Student Dashboard</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Policies &amp; Help</h4>
+          <ul>
+            <li><a href="faq.html">FAQs</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="refund-policy.html">Refund Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://wa.me/918839002163" target="_blank" rel="noopener noreferrer">WhatsApp Support</a></li>
+            <li><a href="mailto:support@studyplify.in">support@studyplify.in</a></li>
+            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Studyplify. All Rights Reserved.</span>
+        <span>Live Interactive 1-on-1 Global Mentorship</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
